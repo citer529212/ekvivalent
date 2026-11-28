@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T07:44:56.189551+00:00",
+  "updated": "2026-11-28T19:59:13.781194+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,19 +9,59 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "7642d2da0cab337b",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f4acbbbda738b3bd",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f3d70f2740f257b6",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+      "section": "world"
+    },
+    {
+      "id": "3953d8b93f75f499",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7479e0f80cfc2f0e",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:10:01 GMT",
+      "section": "world"
+    },
+    {
+      "id": "43587a9eefb34108",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 07:31:14 GMT",
+      "section": "world"
+    },
+    {
       "id": "65e067513a05324a",
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
       "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 21:55:53 GMT",
-      "section": "world"
-    },
-    {
-      "id": "58b7ceb1a51005c1",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 04:13:45 GMT",
       "section": "world"
     },
     {
@@ -41,11 +81,27 @@
       "section": "world"
     },
     {
+      "id": "58b7ceb1a51005c1",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 04:13:45 GMT",
+      "section": "world"
+    },
+    {
       "id": "2eccc11da40e85e3",
       "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
       "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
       "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 18:00:40 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8a5b657587cfb281",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:31:28 GMT",
       "section": "world"
     },
     {
@@ -57,27 +113,11 @@
       "section": "world"
     },
     {
-      "id": "1c0565d52f665d4b",
-      "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 08:13:43 GMT",
-      "section": "world"
-    },
-    {
       "id": "5ef4be14e1a178df",
       "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
       "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
       "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 16:53:46 GMT",
-      "section": "world"
-    },
-    {
-      "id": "c8eeaea13d408f69",
-      "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-      "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
-      "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 07:28:10 GMT",
       "section": "world"
     },
     {
@@ -89,11 +129,11 @@
       "section": "world"
     },
     {
-      "id": "e056cc8e97bf4372",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 13:38:07 GMT",
+      "id": "1c0565d52f665d4b",
+      "title": "Millions of wives in South Asia unprotected from marital rape - study",
+      "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
+      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 08:13:43 GMT",
       "section": "world"
     },
     {
@@ -154,10 +194,10 @@
     },
     {
       "id": "776f6dea0328e2d7",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
       "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 00:05:17 GMT",
+      "published": "Sat, 28 Nov 2026 16:18:58 GMT",
       "section": "world"
     },
     {
@@ -169,12 +209,20 @@
       "section": "world"
     },
     {
-      "id": "5ebdf7f6465550fb",
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
-      "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 01:20:35 GMT",
-      "section": "world"
+      "id": "9f74dc15fd75ee20",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 19:54:16 GMT",
+      "section": "science"
+    },
+    {
+      "id": "e977f372b81bc670",
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 17:30:49 GMT",
+      "section": "science"
     },
     {
       "id": "a38c1440c2b10cd0",
@@ -206,6 +254,14 @@
       "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
       "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 15:27:00 GMT",
+      "section": "science"
+    },
+    {
+      "id": "e056cc8e97bf4372",
+      "title": "Rare turtles found inside baggage at Amsterdam airport",
+      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 13:38:07 GMT",
       "section": "science"
     },
     {
@@ -249,11 +305,19 @@
       "section": "science"
     },
     {
-      "id": "a61b694cddafa7ab",
-      "title": "Second court defeat for Trump's deep-sea mining ambitions",
-      "summary": "Second judge rules against Trump administration's plans to lease areas of ocean floor and survey for mining.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 18:22:28 GMT",
+      "id": "72e3ec17706aa6da",
+      "title": "First hippo born at safari park in more than 40 years",
+      "summary": "A hippo calf is born at Longleat Safari Park as part of a European breeding programme.",
+      "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 07:57:30 GMT",
+      "section": "science"
+    },
+    {
+      "id": "8d7a2ee4c2e1bf9e",
+      "title": "Tribute to farmer who 'saved rare cattle breed'",
+      "summary": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 07:44:51 GMT",
       "section": "science"
     },
     {
@@ -262,14 +326,6 @@
       "summary": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published.",
       "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 07:22:22 GMT",
-      "section": "science"
-    },
-    {
-      "id": "bd75f74e73c3fab5",
-      "title": "Council to set London's highest littering fines",
-      "summary": "Fines for littering will rise from £500 to £750 in Harrow, while fly-tipping will see a £5,000 penalty.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0590g84nno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 06:11:37 GMT",
       "section": "science"
     },
     {
@@ -313,19 +369,11 @@
       "section": "science"
     },
     {
-      "id": "04d7a75d17591af0",
-      "title": "The rising cost of putting food on the table in India",
-      "summary": "India's food inflation is broadening, squeezing household budgets.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 25 Nov 2026 01:02:13 GMT",
-      "section": "science"
-    },
-    {
       "id": "6811ba22810e73a4",
       "title": "Pensions and benefits services still down after 'cyber incident'",
-      "summary": "Experts say the Department for Work and Pensions may have been hit by hackers but the government has not confirmed that.",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 07:36:33 GMT",
+      "published": "Sat, 28 Nov 2026 16:01:09 GMT",
       "section": "technology"
     },
     {
@@ -406,14 +454,6 @@
       "summary": "Meta wants Muse to do for AI what WhatsApp did for messaging - here's what the BBC's technology editor found when she used it.",
       "url": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 24 Nov 2026 09:33:00 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "66403463587777bc",
-      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-      "summary": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public.",
-      "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 23 Nov 2026 23:16:08 GMT",
       "section": "technology"
     },
     {
