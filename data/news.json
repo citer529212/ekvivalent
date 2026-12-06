@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:28:12.419243+00:00",
+  "updated": "2026-12-06T20:28:47.805840+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,19 +9,91 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "b957c5cd42e58a3e",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "id": "01e7f5ae70206ba2",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 10:51:18 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d9d7ff00c41bd3a3",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 18:02:44 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d9e7646d830c6a25",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 16:45:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a3442e871461726f",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8506ae9e444a904e",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 16:45:42 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e62fb43ae96eaa54",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 17:18:09 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a4810f2e19057d3b",
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 18:53:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "49da557deb91c6cb",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 17:18:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a77bafeba14f6b47",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 12:09:52 GMT",
+      "section": "world"
+    },
+    {
+      "id": "5ca97fd2359d7df0",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 14:08:35 GMT",
       "section": "world"
     },
     {
       "id": "9d250f0c64fef8b3",
       "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 03:04:45 GMT",
+      "published": "Sun, 06 Dec 2026 13:24:41 GMT",
       "section": "world"
     },
     {
@@ -33,11 +105,19 @@
       "section": "world"
     },
     {
-      "id": "4148ddd94ea90e07",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 10:04:08 GMT",
+      "id": "cc96f4e0924db413",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 08:58:29 GMT",
+      "section": "world"
+    },
+    {
+      "id": "bb4d5605ba5dc990",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 19:42:03 GMT",
       "section": "world"
     },
     {
@@ -46,6 +126,22 @@
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "section": "world"
+    },
+    {
+      "id": "b957c5cd42e58a3e",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4148ddd94ea90e07",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 10:04:08 GMT",
       "section": "world"
     },
     {
@@ -105,123 +201,19 @@
       "section": "world"
     },
     {
-      "id": "bfdb02c04794e9c2",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 03:44:06 GMT",
+      "id": "05dfc9c5994350df",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 13:04:25 GMT",
       "section": "world"
-    },
-    {
-      "id": "50fb741a5f0be058",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 02:39:16 GMT",
-      "section": "world"
-    },
-    {
-      "id": "48e074b2ed4502f3",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 22:59:01 GMT",
-      "section": "world"
-    },
-    {
-      "id": "d361e8fadad22647",
-      "title": "Meet the face behind a viral AI chatbot",
-      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 06:56:25 GMT",
-      "section": "world"
-    },
-    {
-      "id": "e0d9110ab9e5458e",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:19:25 GMT",
-      "section": "world"
-    },
-    {
-      "id": "4f232840cebf8139",
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
-      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 23:00:13 GMT",
-      "section": "world"
-    },
-    {
-      "id": "be71bc8c69a7089f",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 00:11:33 GMT",
-      "section": "world"
-    },
-    {
-      "id": "f0a7745034d912d2",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:54:40 GMT",
-      "section": "world"
-    },
-    {
-      "id": "ed455f8c40fcd36a",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 19:02:19 GMT",
-      "section": "world"
-    },
-    {
-      "id": "905effc3bc8c7499",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 06:02:51 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2d5db39382855437",
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 20:03:12 GMT",
-      "section": "world"
-    },
-    {
-      "id": "e34e03f9591091d8",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 01:32:28 GMT",
-      "section": "world"
-    },
-    {
-      "id": "1e8c40fd83659f39",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 01:42:21 GMT",
-      "section": "world"
-    },
-    {
-      "id": "21498ff22f6a0260",
-      "title": "'An extraordinary year' for UK weather",
-      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 06:25:01 GMT",
-      "section": "science"
     },
     {
       "id": "856d54ac13081c20",
       "title": "Five celestial events to look out for this winter",
       "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
       "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 00:49:54 GMT",
+      "published": "Sun, 06 Dec 2026 09:49:06 GMT",
       "section": "science"
     },
     {
@@ -229,7 +221,15 @@
       "title": "Meet the goats soft-launching Scottish-grown cashmere",
       "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
       "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 22:37:56 GMT",
+      "published": "Sun, 06 Dec 2026 08:02:46 GMT",
+      "section": "science"
+    },
+    {
+      "id": "21498ff22f6a0260",
+      "title": "'An extraordinary year' for UK weather",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 06:25:01 GMT",
       "section": "science"
     },
     {
@@ -322,7 +322,7 @@
     },
     {
       "id": "6d47fb2250fb6ee2",
-      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "title": "Cheetah cubs born as part of zoo breeding programme",
       "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
       "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 06:29:25 GMT",
@@ -397,7 +397,7 @@
       "title": "Hits, misses and hidden gems - the games that made 2026",
       "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 00:37:46 GMT",
+      "published": "Sun, 06 Dec 2026 10:17:43 GMT",
       "section": "technology"
     },
     {
