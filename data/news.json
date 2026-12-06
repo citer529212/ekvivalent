@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:27:15.446559+00:00",
+  "updated": "2026-12-06T07:28:12.419243+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -13,7 +13,15 @@
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 20:08:19 GMT",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9d250f0c64fef8b3",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 03:04:45 GMT",
       "section": "world"
     },
     {
@@ -21,7 +29,7 @@
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 18:08:07 GMT",
+      "published": "Sun, 06 Dec 2026 03:21:21 GMT",
       "section": "world"
     },
     {
@@ -33,6 +41,14 @@
       "section": "world"
     },
     {
+      "id": "2e96244ecf15393b",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "section": "world"
+    },
+    {
       "id": "796a49dbbd704344",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
@@ -41,19 +57,19 @@
       "section": "world"
     },
     {
+      "id": "aca18c82d4e59638",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "section": "world"
+    },
+    {
       "id": "1a983070dd1092b7",
       "title": "Trump renames California forest after film star John Wayne",
       "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 16:59:38 GMT",
-      "section": "world"
-    },
-    {
-      "id": "aca18c82d4e59638",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 18:55:01 GMT",
       "section": "world"
     },
     {
@@ -97,11 +113,19 @@
       "section": "world"
     },
     {
-      "id": "1e8c40fd83659f39",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 01:42:21 GMT",
+      "id": "50fb741a5f0be058",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 02:39:16 GMT",
+      "section": "world"
+    },
+    {
+      "id": "48e074b2ed4502f3",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 22:59:01 GMT",
       "section": "world"
     },
     {
@@ -129,22 +153,6 @@
       "section": "world"
     },
     {
-      "id": "683f50580c8c4dd8",
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 16:00:32 GMT",
-      "section": "world"
-    },
-    {
-      "id": "cfca6cb6de9dac77",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 17:17:29 GMT",
-      "section": "world"
-    },
-    {
       "id": "be71bc8c69a7089f",
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
       "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
@@ -155,7 +163,7 @@
     {
       "id": "f0a7745034d912d2",
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 08:54:40 GMT",
       "section": "world"
@@ -191,6 +199,38 @@
       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 01:32:28 GMT",
       "section": "world"
+    },
+    {
+      "id": "1e8c40fd83659f39",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 01:42:21 GMT",
+      "section": "world"
+    },
+    {
+      "id": "21498ff22f6a0260",
+      "title": "'An extraordinary year' for UK weather",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 06:25:01 GMT",
+      "section": "science"
+    },
+    {
+      "id": "856d54ac13081c20",
+      "title": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 00:49:54 GMT",
+      "section": "science"
+    },
+    {
+      "id": "c936d047427187dd",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 22:37:56 GMT",
+      "section": "science"
     },
     {
       "id": "56bb0e950f8f5415",
@@ -273,27 +313,19 @@
       "section": "science"
     },
     {
-      "id": "ce448666ebe4e0a6",
-      "title": "Unusual yellow warning for fog could cause longer journey times",
-      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 18:34:15 GMT",
+      "id": "12de917f64e1ef17",
+      "title": "Rare butterfly's future 'can't be taken for granted'",
+      "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 06:30:24 GMT",
       "section": "science"
     },
     {
-      "id": "53d5619e2849e936",
-      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 17:14:10 GMT",
-      "section": "science"
-    },
-    {
-      "id": "1e3afc64e0fd7fd4",
-      "title": "The project mapping out NI's coastlines for future generations",
-      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 15:32:30 GMT",
+      "id": "6d47fb2250fb6ee2",
+      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 06:29:25 GMT",
       "section": "science"
     },
     {
@@ -318,22 +350,6 @@
       "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
       "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 17:37:23 GMT",
-      "section": "science"
-    },
-    {
-      "id": "c6b5eb900de0c895",
-      "title": "Dolphin sightings off west coast of Scotland reach record levels",
-      "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 11:56:19 GMT",
-      "section": "science"
-    },
-    {
-      "id": "90ecd0caf449381a",
-      "title": "National Trust buys block of land on Jurassic Coast",
-      "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:58:48 GMT",
       "section": "science"
     },
     {
@@ -375,6 +391,22 @@
       "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 25 Nov 2026 23:20:43 GMT",
       "section": "science"
+    },
+    {
+      "id": "854ff28b59ce9c27",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 00:37:46 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "96345447d4b1c3cf",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:56:26 GMT",
+      "section": "technology"
     },
     {
       "id": "bf7e44cba3785cad",
@@ -462,22 +494,6 @@
       "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
       "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 18:53:03 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "4dfaa953d317f11c",
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 17:33:59 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "af55a975da928b2d",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 14:55:41 GMT",
       "section": "technology"
     },
     {
