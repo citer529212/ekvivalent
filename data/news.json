@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:20:16.889890+00:00",
+  "updated": "2026-12-09T11:16:27.730606+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,35 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "a108088d9a5d68a9",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "id": "b6f7d6d4d5f93ecb",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 07:55:55 GMT",
+      "section": "world"
+    },
+    {
+      "id": "168b07007d8d5ae1",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:33:42 GMT",
+      "section": "world"
+    },
+    {
+      "id": "df6ebe13072f3d78",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 09:49:37 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f415deb6a9ac9647",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 05:54:58 GMT",
       "section": "world"
     },
     {
@@ -26,18 +50,34 @@
     },
     {
       "id": "35bebc41092bb514",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:54:28 GMT",
+      "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9c48e4c91b4fcdf0",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 11:01:36 GMT",
       "section": "world"
     },
     {
       "id": "e613078a766525c7",
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
       "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 18:10:39 GMT",
+      "published": "Tue, 08 Dec 2026 19:15:56 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a108088d9a5d68a9",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
       "section": "world"
     },
     {
@@ -61,7 +101,7 @@
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 15:59:24 GMT",
+      "published": "Wed, 09 Dec 2026 02:54:35 GMT",
       "section": "world"
     },
     {
@@ -169,51 +209,35 @@
       "section": "world"
     },
     {
-      "id": "ba93798e5fc92a56",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 20:59:09 GMT",
-      "section": "world"
+      "id": "e7659e0547650a4f",
+      "title": "Tiny footprints lead to new nests of the elusive dormouse",
+      "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 11:01:23 GMT",
+      "section": "science"
     },
     {
-      "id": "456d0199a2a8b670",
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 22:51:59 GMT",
-      "section": "world"
+      "id": "903b3273a21cff31",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 06:04:41 GMT",
+      "section": "science"
     },
     {
-      "id": "2bb11b63dd9f3c4c",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 21:27:27 GMT",
-      "section": "world"
+      "id": "801ab7bff6986f38",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 01:21:51 GMT",
+      "section": "science"
     },
     {
-      "id": "5422377a89fd65cd",
-      "title": "What do Australian teenagers think of the social media ban one year on?",
-      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 11:51:28 GMT",
-      "section": "world"
-    },
-    {
-      "id": "50fb741a5f0be058",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 02:39:16 GMT",
-      "section": "world"
-    },
-    {
-      "id": "5b47493aa11365ae",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 15:35:55 GMT",
+      "id": "977a6aca51c18642",
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:08 GMT",
       "section": "science"
     },
     {
@@ -221,7 +245,15 @@
       "title": "Why are data centres such a big deal in Scotland?",
       "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
       "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 06:08:56 GMT",
+      "published": "Tue, 08 Dec 2026 18:33:33 GMT",
+      "section": "science"
+    },
+    {
+      "id": "5b47493aa11365ae",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 15:35:55 GMT",
       "section": "science"
     },
     {
@@ -262,38 +294,6 @@
       "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
       "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 08:02:46 GMT",
-      "section": "science"
-    },
-    {
-      "id": "21498ff22f6a0260",
-      "title": "'An extraordinary year' for UK weather",
-      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 06:25:01 GMT",
-      "section": "science"
-    },
-    {
-      "id": "56bb0e950f8f5415",
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 10:09:33 GMT",
-      "section": "science"
-    },
-    {
-      "id": "5edfae8738ebfa0f",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:52:51 GMT",
-      "section": "science"
-    },
-    {
-      "id": "46d0d0f8b122dc3a",
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 11:37:49 GMT",
       "section": "science"
     },
     {
@@ -361,12 +361,28 @@
       "section": "science"
     },
     {
-      "id": "1e3afc64e0fd7fd4",
-      "title": "The project mapping out NI's coastlines for future generations",
-      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 15:32:30 GMT",
-      "section": "science"
+      "id": "dbb67e0c2b1ee3e9",
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:44:41 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "68361ac2a332c337",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 06:45:37 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "6f1bfabc393813c0",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 06:25:30 GMT",
+      "section": "technology"
     },
     {
       "id": "9560512994255928",
@@ -401,51 +417,11 @@
       "section": "technology"
     },
     {
-      "id": "1aa0712a85eb8ebd",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "a677ba5900d56ab6",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:28:13 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "854ff28b59ce9c27",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:17:43 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "96345447d4b1c3cf",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 20:56:26 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "bf7e44cba3785cad",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 10:59:40 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "e4b76c62bde271b9",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 09:14:54 GMT",
+      "id": "f4a451ae733af4bc",
+      "title": "Tech Life",
+      "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 21:00:00 GMT",
       "section": "technology"
     },
     {
@@ -470,14 +446,6 @@
       "summary": "Video gaming is huge - it's more lucrative than the movies and music combined.",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 17 Nov 2026 20:30:00 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "9798c5d5f4ba159b",
-      "title": "Tech Life",
-      "summary": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 10 Nov 2026 20:30:00 GMT",
       "section": "technology"
     },
     {
