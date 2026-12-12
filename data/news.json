@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:01:39.480628+00:00",
+  "updated": "2026-12-12T09:31:19.793711+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,27 +9,59 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "72478cf7fc76db50",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 14:22:47 GMT",
+      "id": "50366b7f7c561a56",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 06:02:14 GMT",
       "section": "world"
     },
     {
-      "id": "1404fd2528955dc1",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 11:40:39 GMT",
+      "id": "965922785f88724e",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 01:25:30 GMT",
       "section": "world"
     },
     {
-      "id": "801e61d3358db9db",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 08:02:42 GMT",
+      "id": "ca87558896d427ad",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 03:54:14 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d3d12ce9908fa365",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 07:37:42 GMT",
+      "section": "world"
+    },
+    {
+      "id": "3dc512f6ed40f902",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 07:42:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a710a1e8b6ad0c57",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 17:48:41 GMT",
+      "section": "world"
+    },
+    {
+      "id": "494d059b2ae15664",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 19:32:10 GMT",
       "section": "world"
     },
     {
@@ -37,7 +69,15 @@
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 04:17:38 GMT",
+      "published": "Fri, 11 Dec 2026 17:03:26 GMT",
+      "section": "world"
+    },
+    {
+      "id": "35284842b33da97c",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 15:11:21 GMT",
       "section": "world"
     },
     {
@@ -65,6 +105,22 @@
       "section": "world"
     },
     {
+      "id": "e59bede90fe8c00e",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 20:56:01 GMT",
+      "section": "world"
+    },
+    {
+      "id": "1404fd2528955dc1",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 11:40:39 GMT",
+      "section": "world"
+    },
+    {
       "id": "0f3cefb3748ab584",
       "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
       "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
@@ -89,19 +145,19 @@
       "section": "world"
     },
     {
-      "id": "53b1e2d87ee21bc4",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 11:15:53 GMT",
+      "id": "4170dbe39dfe476e",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 23:09:01 GMT",
       "section": "world"
     },
     {
       "id": "959640d6ed961b09",
-      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
-      "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
       "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 12:20:40 GMT",
+      "published": "Fri, 11 Dec 2026 16:43:48 GMT",
       "section": "world"
     },
     {
@@ -145,60 +201,28 @@
       "section": "world"
     },
     {
-      "id": "6834d99f25225813",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 06:03:06 GMT",
+      "id": "5bf2e3c6aa65f5b4",
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 00:32:35 GMT",
       "section": "world"
     },
     {
-      "id": "30b3e2b9f62f3926",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 00:12:22 GMT",
-      "section": "world"
+      "id": "1edf4b97a90c20e1",
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 07:12:44 GMT",
+      "section": "science"
     },
     {
-      "id": "0ed198983b7d5f8b",
-      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 21:37:53 GMT",
-      "section": "world"
-    },
-    {
-      "id": "649407d2a7231464",
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 04:57:17 GMT",
-      "section": "world"
-    },
-    {
-      "id": "99495a53732bb454",
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 04:44:15 GMT",
-      "section": "world"
-    },
-    {
-      "id": "f043297380afd293",
-      "title": "How much crime is there on the New York City subway?",
-      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 16:46:44 GMT",
-      "section": "world"
-    },
-    {
-      "id": "5804e4078845e5f9",
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 16:12:12 GMT",
-      "section": "world"
+      "id": "e9df9a9f1c7e4de2",
+      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 17:06:23 GMT",
+      "section": "science"
     },
     {
       "id": "16703625cb6539df",
@@ -289,6 +313,14 @@
       "section": "science"
     },
     {
+      "id": "90941209c55864ba",
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 09:28:48 GMT",
+      "section": "science"
+    },
+    {
       "id": "977a6aca51c18642",
       "title": "A resurgence for the soap that grows on trees",
       "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
@@ -305,27 +337,11 @@
       "section": "science"
     },
     {
-      "id": "90941209c55864ba",
-      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 09:28:48 GMT",
-      "section": "science"
-    },
-    {
       "id": "166bb5548d3399e0",
       "title": "Huge clouds of river foam 'occurred naturally'",
       "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
       "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 16:16:32 GMT",
-      "section": "science"
-    },
-    {
-      "id": "8248d71c454f0027",
-      "title": "'Serious concerns' over drone factory expansion plans",
-      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:07:32 GMT",
       "section": "science"
     },
     {
@@ -369,6 +385,30 @@
       "section": "science"
     },
     {
+      "id": "d37307f71a2ad6b0",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "b906a594ffe5e0f2",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:21:44 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "c1722b12c9f656b2",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:02:35 GMT",
+      "section": "technology"
+    },
+    {
       "id": "dfedc909c9b74238",
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
@@ -377,11 +417,19 @@
       "section": "technology"
     },
     {
-      "id": "e59bede90fe8c00e",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 12:45:01 GMT",
+      "id": "53b1e2d87ee21bc4",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 11:15:53 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "99495a53732bb454",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 04:44:15 GMT",
       "section": "technology"
     },
     {
@@ -425,42 +473,10 @@
       "section": "technology"
     },
     {
-      "id": "29b07a9029c8bee2",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:10:25 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "cc280349f52849c2",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 08:18:07 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "9c48e4c91b4fcdf0",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 03:04:24 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "505938985f46da93",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 19:19:54 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "f4a451ae733af4bc",
+      "id": "9e79d7593eda1382",
       "title": "Tech Life",
       "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 21:00:00 GMT",
       "section": "technology"
     },
@@ -489,6 +505,14 @@
       "section": "technology"
     },
     {
+      "id": "eea4f001a98d24cd",
+      "title": "Tech Now",
+      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+      "section": "technology"
+    },
+    {
       "id": "5a39c45f93fc7f4a",
       "title": "Tech Now",
       "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
@@ -510,14 +534,6 @@
       "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 21 Nov 2026 01:00:00 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "332f7fa7e6f224cf",
-      "title": "Tech Now",
-      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 14 Nov 2026 01:00:00 GMT",
       "section": "technology"
     }
   ]
