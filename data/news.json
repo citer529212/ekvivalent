@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:01:42.682917+00:00",
+  "updated": "2026-12-17T05:49:19.520469+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,19 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "1d62149ad2ce4da3",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 05:07:15 GMT",
+      "section": "world"
+    },
+    {
       "id": "26c198d2b25344c0",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "published": "Thu, 17 Dec 2026 04:43:02 GMT",
       "section": "world"
     },
     {
@@ -25,11 +33,19 @@
       "section": "world"
     },
     {
+      "id": "877d1c9a9524dc66",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:59:09 GMT",
+      "section": "world"
+    },
+    {
       "id": "20f02d502c48233e",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 16:54:50 GMT",
+      "published": "Wed, 16 Dec 2026 21:50:42 GMT",
       "section": "world"
     },
     {
@@ -41,8 +57,16 @@
       "section": "world"
     },
     {
+      "id": "196d926af7a05a70",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 02:00:49 GMT",
+      "section": "world"
+    },
+    {
       "id": "7c15e3ed50154570",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 19:26:16 GMT",
@@ -81,19 +105,19 @@
       "section": "world"
     },
     {
+      "id": "7a1478ceb6c5e5bf",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 22:15:30 GMT",
+      "section": "world"
+    },
+    {
       "id": "fc3425478b7282a8",
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
       "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
       "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 18:10:29 GMT",
-      "section": "world"
-    },
-    {
-      "id": "96e6a95e594d2b8a",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 16:02:12 GMT",
       "section": "world"
     },
     {
@@ -105,27 +129,35 @@
       "section": "world"
     },
     {
-      "id": "751a9a2c623a52f9",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 10:02:36 GMT",
+      "id": "96e6a95e594d2b8a",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 16:02:12 GMT",
       "section": "world"
     },
     {
-      "id": "912a0daed4ad3a68",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 07:38:40 GMT",
+      "id": "a354d9aa5a80c02a",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 01:51:07 GMT",
       "section": "world"
     },
     {
-      "id": "d933257d418baec1",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 00:07:01 GMT",
+      "id": "3f0668311abcad69",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 21:30:21 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9bac676cb6020929",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 21:19:43 GMT",
       "section": "world"
     },
     {
@@ -145,27 +177,27 @@
       "section": "world"
     },
     {
-      "id": "a85c717d45d24582",
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 02:42:29 GMT",
+      "id": "e47c3bb993104218",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 01:28:36 GMT",
       "section": "world"
     },
     {
-      "id": "53c0d85767b99638",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 17:42:03 GMT",
+      "id": "44aafd19c9724eff",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 01:42:43 GMT",
       "section": "world"
     },
     {
-      "id": "1e2817a59633b505",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 04:14:31 GMT",
+      "id": "4d3b1eb9cb4a73b9",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:30:57 GMT",
       "section": "world"
     },
     {
@@ -177,36 +209,12 @@
       "section": "world"
     },
     {
-      "id": "63fc7f2de7a1dd9e",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 06:09:13 GMT",
-      "section": "world"
-    },
-    {
-      "id": "a10bfbd28f07ef6b",
-      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 04:54:22 GMT",
-      "section": "world"
-    },
-    {
-      "id": "6cd7ccce9ed8aa46",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 00:25:42 GMT",
-      "section": "world"
-    },
-    {
-      "id": "a3c172be46a15101",
-      "title": "How India became the world's 'protest capital'",
-      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 00:31:52 GMT",
-      "section": "world"
+      "id": "28b4e425902e12fa",
+      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:51:09 GMT",
+      "section": "science"
     },
     {
       "id": "2462c72da4b7bc2e",
@@ -257,6 +265,14 @@
       "section": "science"
     },
     {
+      "id": "1e2817a59633b505",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 04:14:31 GMT",
+      "section": "science"
+    },
+    {
       "id": "e4f0ce110a4b15c2",
       "title": "New environment minister appointed to tackle climate change challenge",
       "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
@@ -297,14 +313,6 @@
       "section": "science"
     },
     {
-      "id": "1edf4b97a90c20e1",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 07:12:44 GMT",
-      "section": "science"
-    },
-    {
       "id": "4b90cdfbb2073279",
       "title": "First area opens in nature reserve expansion project",
       "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
@@ -337,19 +345,43 @@
       "section": "science"
     },
     {
-      "id": "8c65bfef756ae0a9",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 19:05:16 GMT",
+      "id": "c123b6bcf7af0340",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 03:28:01 GMT",
       "section": "technology"
     },
     {
       "id": "995c0b925577e572",
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:30:12 GMT",
+      "published": "Thu, 17 Dec 2026 02:23:09 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "8c65bfef756ae0a9",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 01:19:32 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "6e68675eb90e6328",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:18:13 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "eb1bb2ceb1f4ed38",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 21:15:58 GMT",
       "section": "technology"
     },
     {
@@ -406,30 +438,6 @@
       "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
       "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 10:00:20 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "9b3f5107501d4776",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 00:03:13 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "e7fb4cf5ece8ce15",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 15:57:56 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "e6d3c5a3a9868d91",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 12:53:07 GMT",
       "section": "technology"
     },
     {
