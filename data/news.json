@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:49:19.520469+00:00",
+  "updated": "2026-12-17T12:59:14.300504+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -10,10 +10,106 @@
   "articles": [
     {
       "id": "1d62149ad2ce4da3",
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 05:07:15 GMT",
+      "published": "Thu, 17 Dec 2026 12:13:04 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4db56cb9b77c9ea9",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:59:20 GMT",
+      "section": "world"
+    },
+    {
+      "id": "3e0dd0d05e05b378",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:20:14 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d0ecc2c8f228fc2d",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 06:22:05 GMT",
+      "section": "world"
+    },
+    {
+      "id": "63cfa04e8668d9c8",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:58:14 GMT",
+      "section": "world"
+    },
+    {
+      "id": "936728991a6643e2",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:22:57 GMT",
+      "section": "world"
+    },
+    {
+      "id": "1f48d1b778860cc7",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 12:29:05 GMT",
+      "section": "world"
+    },
+    {
+      "id": "878232fffff20559",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 09:33:39 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0095acd76c42707c",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 06:05:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "bb5f3031f508037a",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 07:58:48 GMT",
+      "section": "world"
+    },
+    {
+      "id": "196d926af7a05a70",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 02:00:49 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0aa197b21e427a80",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:55:00 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6e68675eb90e6328",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:18:13 GMT",
       "section": "world"
     },
     {
@@ -22,14 +118,6 @@
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 04:43:02 GMT",
-      "section": "world"
-    },
-    {
-      "id": "35cdc5e19a42b6b1",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:22:58 GMT",
       "section": "world"
     },
     {
@@ -49,22 +137,6 @@
       "section": "world"
     },
     {
-      "id": "5d6cb807ce843966",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:21:56 GMT",
-      "section": "world"
-    },
-    {
-      "id": "196d926af7a05a70",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 02:00:49 GMT",
-      "section": "world"
-    },
-    {
       "id": "7c15e3ed50154570",
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
@@ -81,65 +153,17 @@
       "section": "world"
     },
     {
-      "id": "222ff2e2ee43dcbf",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 17:46:06 GMT",
-      "section": "world"
-    },
-    {
-      "id": "d41e10d756e799e5",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 13:27:46 GMT",
-      "section": "world"
-    },
-    {
-      "id": "e3fd4307c334c151",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 05:41:11 GMT",
-      "section": "world"
-    },
-    {
-      "id": "7a1478ceb6c5e5bf",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 22:15:30 GMT",
-      "section": "world"
-    },
-    {
-      "id": "fc3425478b7282a8",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 18:10:29 GMT",
-      "section": "world"
-    },
-    {
-      "id": "ea3073310ad939a8",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 15:46:04 GMT",
-      "section": "world"
-    },
-    {
-      "id": "96e6a95e594d2b8a",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 16:02:12 GMT",
+      "id": "5fb3ab95932136e5",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 07:52:54 GMT",
       "section": "world"
     },
     {
       "id": "a354d9aa5a80c02a",
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 01:51:07 GMT",
       "section": "world"
@@ -169,14 +193,6 @@
       "section": "world"
     },
     {
-      "id": "12e806f56b3b0e94",
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 11:44:47 GMT",
-      "section": "world"
-    },
-    {
       "id": "e47c3bb993104218",
       "title": "Young Africans hired to play video games for Chinese players",
       "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
@@ -193,24 +209,24 @@
       "section": "world"
     },
     {
-      "id": "4d3b1eb9cb4a73b9",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:30:57 GMT",
-      "section": "world"
+      "id": "508f51c6750d5ab8",
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:41:37 GMT",
+      "section": "science"
     },
     {
-      "id": "7db2c7af46595c62",
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 00:23:55 GMT",
-      "section": "world"
+      "id": "8884c3b0b4f66bf4",
+      "title": "2026 will be UK's hottest year on record",
+      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 07:12:25 GMT",
+      "section": "science"
     },
     {
       "id": "28b4e425902e12fa",
-      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "title": "2026 expected to be UK's warmest year on record, Met Office says",
       "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
       "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 00:51:09 GMT",
@@ -297,19 +313,11 @@
       "section": "science"
     },
     {
-      "id": "2c5924d5c36d4527",
-      "title": "Rare species of spider found in Wales for the first time",
-      "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 12:50:20 GMT",
-      "section": "science"
-    },
-    {
-      "id": "f0c222c9eb51bbb7",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 02:25:54 GMT",
+      "id": "f2bebdd8973d426b",
+      "title": "Delight at first peat bog beaver release",
+      "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 12:38:11 GMT",
       "section": "science"
     },
     {
@@ -345,6 +353,22 @@
       "section": "science"
     },
     {
+      "id": "4ed3184ae4930d40",
+      "title": "England's esports team crowned champions of Europe",
+      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 12:38:36 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "114f877197fa559c",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:07:16 GMT",
+      "section": "technology"
+    },
+    {
       "id": "c123b6bcf7af0340",
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
@@ -366,14 +390,6 @@
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 01:19:32 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "6e68675eb90e6328",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:18:13 GMT",
       "section": "technology"
     },
     {
@@ -414,30 +430,6 @@
       "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
       "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "2f833277792ac8b7",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 14:06:38 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "9908bd47c1758c7e",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 13:21:46 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "9de16ee1f6927791",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 10:00:20 GMT",
       "section": "technology"
     },
     {
