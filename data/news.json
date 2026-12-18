@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:02:35.785902+00:00",
+  "updated": "2026-12-18T05:18:30.862276+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -13,23 +13,31 @@
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 21:51:52 GMT",
+      "published": "Thu, 17 Dec 2026 23:57:19 GMT",
       "section": "world"
     },
     {
-      "id": "3e0dd0d05e05b378",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 11:20:14 GMT",
+      "id": "c3b3de301092ad17",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 02:02:10 GMT",
       "section": "world"
     },
     {
-      "id": "37e08adebce28da5",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 15:55:52 GMT",
+      "id": "8b76c9ab02743720",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 23:22:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e53cf84bf1adf7cd",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:32:48 GMT",
       "section": "world"
     },
     {
@@ -41,11 +49,19 @@
       "section": "world"
     },
     {
-      "id": "8b76c9ab02743720",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 21:20:29 GMT",
+      "id": "00829b1abdf4ece1",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 22:13:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "3e0dd0d05e05b378",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:20:14 GMT",
       "section": "world"
     },
     {
@@ -145,14 +161,6 @@
       "section": "world"
     },
     {
-      "id": "d0ecc2c8f228fc2d",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 06:22:05 GMT",
-      "section": "world"
-    },
-    {
       "id": "5fb3ab95932136e5",
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
@@ -193,20 +201,20 @@
       "section": "world"
     },
     {
-      "id": "10e7ff2737fac42d",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 18:26:09 GMT",
+      "id": "48e66eda3dd5bcb7",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:34:48 GMT",
       "section": "world"
     },
     {
-      "id": "4d3b1eb9cb4a73b9",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:30:57 GMT",
-      "section": "world"
+      "id": "60bde0f1e118b25c",
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 22:52:38 GMT",
+      "section": "science"
     },
     {
       "id": "508f51c6750d5ab8",
@@ -289,14 +297,6 @@
       "section": "science"
     },
     {
-      "id": "e4f0ce110a4b15c2",
-      "title": "New environment minister appointed to tackle climate change challenge",
-      "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 19:30:30 GMT",
-      "section": "science"
-    },
-    {
       "id": "f2bebdd8973d426b",
       "title": "Delight at first peat bog beaver release",
       "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
@@ -343,6 +343,30 @@
       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 14:50:45 GMT",
       "section": "science"
+    },
+    {
+      "id": "7a8779ea8c0c15ab",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 03:17:44 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "868651828eac864b",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 02:13:28 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "01e3cb4434992eb6",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:02:50 GMT",
+      "section": "technology"
     },
     {
       "id": "4ed3184ae4930d40",
@@ -398,30 +422,6 @@
       "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 21:15:58 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "be9b6d6e3c46cdb6",
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 13:31:55 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "1d4bf704f89bfd59",
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 07:42:40 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "024b36ea3595e9ec",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 23:08:57 GMT",
       "section": "technology"
     },
     {
