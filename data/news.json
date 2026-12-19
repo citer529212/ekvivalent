@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:00:10.884305+00:00",
+  "updated": "2026-12-19T17:01:19.556407+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,27 +9,27 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "d4d299a5fe2315f5",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 16:20:25 GMT",
+      "section": "world"
+    },
+    {
+      "id": "64173852d5ae617c",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 15:59:59 GMT",
+      "section": "world"
+    },
+    {
       "id": "aec9b3356666164c",
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 23:54:54 GMT",
-      "section": "world"
-    },
-    {
-      "id": "9221ae2c3c768e94",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 11:55:10 GMT",
-      "section": "world"
-    },
-    {
-      "id": "cb97c1e13fbaf770",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
       "section": "world"
     },
     {
@@ -41,19 +41,27 @@
       "section": "world"
     },
     {
-      "id": "ce4f5c93d251e836",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:33:50 GMT",
+      "id": "a7de8fb3f0fdbacc",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 13:01:23 GMT",
       "section": "world"
     },
     {
-      "id": "da1a2bfb0891841b",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "id": "cb97c1e13fbaf770",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9221ae2c3c768e94",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
       "section": "world"
     },
     {
@@ -73,6 +81,14 @@
       "section": "world"
     },
     {
+      "id": "da1a2bfb0891841b",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "section": "world"
+    },
+    {
       "id": "80e66cf9c5a8ae67",
       "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
@@ -81,11 +97,27 @@
       "section": "world"
     },
     {
+      "id": "157c8fc19b5a3ae3",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 01:13:58 GMT",
+      "section": "world"
+    },
+    {
       "id": "8f57fdb11ffa581b",
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+      "section": "world"
+    },
+    {
+      "id": "ce4f5c93d251e836",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:33:50 GMT",
       "section": "world"
     },
     {
@@ -154,7 +186,7 @@
     },
     {
       "id": "c2124e05d806c046",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 23:01:59 GMT",
@@ -174,14 +206,6 @@
       "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:01:55 GMT",
-      "section": "world"
-    },
-    {
-      "id": "10e7ff2737fac42d",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 02:38:57 GMT",
       "section": "world"
     },
     {
@@ -310,14 +334,6 @@
       "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
       "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 11:27:07 GMT",
-      "section": "science"
-    },
-    {
-      "id": "6d0738193baebb1b",
-      "title": "Heath's restoration to 'cut fire and flood risk'",
-      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 06:15:31 GMT",
       "section": "science"
     },
     {
