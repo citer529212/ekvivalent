@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:08:02.917643+00:00",
+  "updated": "2026-12-19T12:00:10.884305+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -17,11 +17,19 @@
       "section": "world"
     },
     {
-      "id": "da1a2bfb0891841b",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "id": "9221ae2c3c768e94",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 11:55:10 GMT",
+      "section": "world"
+    },
+    {
+      "id": "cb97c1e13fbaf770",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
       "section": "world"
     },
     {
@@ -29,23 +37,7 @@
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 21:45:15 GMT",
-      "section": "world"
-    },
-    {
-      "id": "80e66cf9c5a8ae67",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2c631a0759f50e9a",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 19:55:02 GMT",
+      "published": "Sat, 19 Dec 2026 05:13:33 GMT",
       "section": "world"
     },
     {
@@ -57,19 +49,11 @@
       "section": "world"
     },
     {
-      "id": "79ec5dcd8c9bf25f",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 21:18:24 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8f57fdb11ffa581b",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+      "id": "da1a2bfb0891841b",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
       "section": "world"
     },
     {
@@ -81,6 +65,30 @@
       "section": "world"
     },
     {
+      "id": "2c631a0759f50e9a",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 19:55:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "80e66cf9c5a8ae67",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8f57fdb11ffa581b",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+      "section": "world"
+    },
+    {
       "id": "112950f810608be6",
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
@@ -89,19 +97,11 @@
       "section": "world"
     },
     {
-      "id": "234294418701ea6b",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 12:49:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "98b3216cadce4f26",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 15:51:58 GMT",
+      "id": "79ec5dcd8c9bf25f",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 21:18:24 GMT",
       "section": "world"
     },
     {
@@ -289,6 +289,22 @@
       "section": "science"
     },
     {
+      "id": "d62fab58e86f9161",
+      "title": "Designs sought for new public art trail",
+      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 11:22:34 GMT",
+      "section": "science"
+    },
+    {
+      "id": "fa9f1db169fa9958",
+      "title": "The growing appeal of a handmade Christmas",
+      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:15:33 GMT",
+      "section": "science"
+    },
+    {
       "id": "8da33e0ce8a6127b",
       "title": "Volunteer 'goat checkers' wanted in city park",
       "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
@@ -302,22 +318,6 @@
       "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
       "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 06:15:31 GMT",
-      "section": "science"
-    },
-    {
-      "id": "9b356c6119b47195",
-      "title": "Volunteers claim secrecy is slowing nurdle clean up",
-      "summary": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 06:10:03 GMT",
-      "section": "science"
-    },
-    {
-      "id": "f2bebdd8973d426b",
-      "title": "Delight at first peat bog beaver release",
-      "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 12:38:11 GMT",
       "section": "science"
     },
     {
