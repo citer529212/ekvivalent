@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:01:19.556407+00:00",
+  "updated": "2026-12-19T21:15:27.662057+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -13,7 +13,15 @@
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 16:20:25 GMT",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "section": "world"
+    },
+    {
+      "id": "863b5ae581e82e8f",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:12:38 GMT",
       "section": "world"
     },
     {
@@ -25,11 +33,43 @@
       "section": "world"
     },
     {
-      "id": "aec9b3356666164c",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+      "id": "2e74b245d747babd",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:07:20 GMT",
+      "section": "world"
+    },
+    {
+      "id": "cb97c1e13fbaf770",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+      "section": "world"
+    },
+    {
+      "id": "85a9cb64731de381",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 04:47:47 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9221ae2c3c768e94",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
+      "section": "world"
+    },
+    {
+      "id": "231f0c25082d2626",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 20:38:17 GMT",
       "section": "world"
     },
     {
@@ -49,38 +89,6 @@
       "section": "world"
     },
     {
-      "id": "cb97c1e13fbaf770",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "9221ae2c3c768e94",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
-      "section": "world"
-    },
-    {
-      "id": "85a9cb64731de381",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 04:47:47 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2c631a0759f50e9a",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 19:55:02 GMT",
-      "section": "world"
-    },
-    {
       "id": "da1a2bfb0891841b",
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
@@ -89,51 +97,11 @@
       "section": "world"
     },
     {
-      "id": "80e66cf9c5a8ae67",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "section": "world"
-    },
-    {
       "id": "157c8fc19b5a3ae3",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8f57fdb11ffa581b",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "ce4f5c93d251e836",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:33:50 GMT",
-      "section": "world"
-    },
-    {
-      "id": "112950f810608be6",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 19:57:35 GMT",
-      "section": "world"
-    },
-    {
-      "id": "79ec5dcd8c9bf25f",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 21:18:24 GMT",
       "section": "world"
     },
     {
@@ -207,6 +175,22 @@
       "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:01:55 GMT",
       "section": "world"
+    },
+    {
+      "id": "80e66cf9c5a8ae67",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e6bf2665b2c4a5ce",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:17:14 GMT",
+      "section": "science"
     },
     {
       "id": "1ca92453e84336ae",
@@ -305,14 +289,6 @@
       "section": "science"
     },
     {
-      "id": "6c1ff9e433c9af76",
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 13:46:54 GMT",
-      "section": "science"
-    },
-    {
       "id": "d62fab58e86f9161",
       "title": "Designs sought for new public art trail",
       "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
@@ -326,14 +302,6 @@
       "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
       "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 07:15:33 GMT",
-      "section": "science"
-    },
-    {
-      "id": "8da33e0ce8a6127b",
-      "title": "Volunteer 'goat checkers' wanted in city park",
-      "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:27:07 GMT",
       "section": "science"
     },
     {
