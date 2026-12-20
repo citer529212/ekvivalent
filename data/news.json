@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:10:44.825804+00:00",
+  "updated": "2026-12-20T17:19:19.582499+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,8 +9,24 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "399748b67a3cac3a",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 15:59:49 GMT",
+      "section": "world"
+    },
+    {
+      "id": "c6dcc552771270a9",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "section": "world"
+    },
+    {
       "id": "b0897459b50d50a2",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 11:14:22 GMT",
@@ -25,6 +41,14 @@
       "section": "world"
     },
     {
+      "id": "c688ef8cffa743b3",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 13:11:23 GMT",
+      "section": "world"
+    },
+    {
       "id": "f301033b92724c77",
       "title": "Jordan executes three men over deadly church shooting",
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
@@ -33,11 +57,19 @@
       "section": "world"
     },
     {
+      "id": "abe1efc0d9f714b4",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+      "section": "world"
+    },
+    {
       "id": "f4efc6327d3401e2",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
       "section": "world"
     },
     {
@@ -46,14 +78,6 @@
       "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-      "section": "world"
-    },
-    {
-      "id": "abe1efc0d9f714b4",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
       "section": "world"
     },
     {
@@ -69,7 +93,7 @@
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+      "published": "Sun, 20 Dec 2026 17:12:28 GMT",
       "section": "world"
     },
     {
@@ -78,46 +102,6 @@
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-      "section": "world"
-    },
-    {
-      "id": "64173852d5ae617c",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 15:59:59 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2e74b245d747babd",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:07:20 GMT",
-      "section": "world"
-    },
-    {
-      "id": "a7de8fb3f0fdbacc",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 13:01:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "cb97c1e13fbaf770",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "85a9cb64731de381",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 04:47:47 GMT",
       "section": "world"
     },
     {
@@ -318,6 +302,14 @@
       "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 07:05:49 GMT",
+      "section": "science"
+    },
+    {
+      "id": "a7de8fb3f0fdbacc",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 13:01:23 GMT",
       "section": "science"
     },
     {
