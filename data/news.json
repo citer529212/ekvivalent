@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:19:19.582499+00:00",
+  "updated": "2026-12-20T21:34:34.904320+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -13,7 +13,7 @@
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 15:59:49 GMT",
+      "published": "Sun, 20 Dec 2026 17:57:08 GMT",
       "section": "world"
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "id": "b0897459b50d50a2",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 11:14:22 GMT",
@@ -67,7 +67,7 @@
     {
       "id": "f4efc6327d3401e2",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 15:29:13 GMT",
       "section": "world"
@@ -91,7 +91,7 @@
     {
       "id": "231f0c25082d2626",
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:12:28 GMT",
       "section": "world"
@@ -102,6 +102,14 @@
       "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "section": "world"
+    },
+    {
+      "id": "89a53e119fa4c38c",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 16:23:27 GMT",
       "section": "world"
     },
     {
@@ -134,14 +142,6 @@
       "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
       "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 14:21:37 GMT",
-      "section": "world"
-    },
-    {
-      "id": "4c217354bc319de9",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
-      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 22:41:04 GMT",
       "section": "world"
     },
     {
@@ -183,6 +183,14 @@
       "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 01:13:58 GMT",
       "section": "world"
+    },
+    {
+      "id": "299b219c6c0fd948",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 18:20:30 GMT",
+      "section": "science"
     },
     {
       "id": "fa1a8a4339e85bbc",
@@ -281,14 +289,6 @@
       "section": "science"
     },
     {
-      "id": "a3e06395f55a444e",
-      "title": "Europe votes to develop independent astronaut programme",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 16:49:01 GMT",
-      "section": "science"
-    },
-    {
       "id": "d783b4025447af13",
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
       "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
@@ -318,6 +318,14 @@
       "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
       "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 16:10:04 GMT",
+      "section": "science"
+    },
+    {
+      "id": "a3e06395f55a444e",
+      "title": "Europe votes to develop independent astronaut programme",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 16:49:01 GMT",
       "section": "science"
     },
     {
