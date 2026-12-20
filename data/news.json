@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:15:27.662057+00:00",
+  "updated": "2026-12-20T04:56:36.094038+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,19 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "d4d299a5fe2315f5",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "id": "b0897459b50d50a2",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:05:23 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7a999d1910d1afa2",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
       "section": "world"
     },
     {
@@ -22,6 +30,14 @@
       "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d4d299a5fe2315f5",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
       "section": "world"
     },
     {
@@ -57,16 +73,8 @@
       "section": "world"
     },
     {
-      "id": "9221ae2c3c768e94",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
-      "section": "world"
-    },
-    {
       "id": "231f0c25082d2626",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 20:38:17 GMT",
@@ -145,6 +153,30 @@
       "section": "world"
     },
     {
+      "id": "4e3d67c685016ee3",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
+      "section": "world"
+    },
+    {
+      "id": "9847d56283c04034",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 01:15:27 GMT",
+      "section": "world"
+    },
+    {
+      "id": "c1d9eef13a253074",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
+      "section": "world"
+    },
+    {
       "id": "374e92f1621e3ab5",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
@@ -161,28 +193,12 @@
       "section": "world"
     },
     {
-      "id": "50b3a0211ab55a1d",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:28:59 GMT",
-      "section": "world"
-    },
-    {
-      "id": "57d123a7e115ce43",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:01:55 GMT",
-      "section": "world"
-    },
-    {
-      "id": "80e66cf9c5a8ae67",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "section": "world"
+      "id": "fa1a8a4339e85bbc",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
+      "section": "science"
     },
     {
       "id": "e6bf2665b2c4a5ce",
@@ -281,14 +297,6 @@
       "section": "science"
     },
     {
-      "id": "e7e3cdea0208a038",
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 14:10:23 GMT",
-      "section": "science"
-    },
-    {
       "id": "d62fab58e86f9161",
       "title": "Designs sought for new public art trail",
       "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
@@ -335,6 +343,14 @@
       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 14:50:45 GMT",
       "section": "science"
+    },
+    {
+      "id": "bc50a72f23ca1c14",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "section": "technology"
     },
     {
       "id": "ace164b97ed47beb",
@@ -422,22 +438,6 @@
       "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 03:28:01 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "995c0b925577e572",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 02:23:09 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "8c65bfef756ae0a9",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 01:19:32 GMT",
       "section": "technology"
     },
     {
