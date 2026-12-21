@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:34:34.904320+00:00",
+  "updated": "2026-12-21T05:36:23.471342+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,43 +9,83 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "399748b67a3cac3a",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 17:57:08 GMT",
-      "section": "world"
-    },
-    {
       "id": "c6dcc552771270a9",
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "published": "Sun, 20 Dec 2026 22:19:15 GMT",
       "section": "world"
     },
     {
-      "id": "b0897459b50d50a2",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 11:14:22 GMT",
+      "id": "399748b67a3cac3a",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 03:20:39 GMT",
       "section": "world"
     },
     {
-      "id": "7a999d1910d1afa2",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+      "id": "4a3bd1a27d734686",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:48:47 GMT",
       "section": "world"
     },
     {
-      "id": "c688ef8cffa743b3",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 13:11:23 GMT",
+      "id": "7897fa763b3e6ea7",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:09:25 GMT",
+      "section": "world"
+    },
+    {
+      "id": "cda59aa5513af239",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 21:06:14 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e7ce2640cd55c537",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 04:56:57 GMT",
+      "section": "world"
+    },
+    {
+      "id": "77d998b08e275691",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:10:32 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0607d222a3241f77",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+      "section": "world"
+    },
+    {
+      "id": "299b219c6c0fd948",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 18:20:30 GMT",
+      "section": "world"
+    },
+    {
+      "id": "60a6b06ae00b2a9f",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 20:05:13 GMT",
       "section": "world"
     },
     {
@@ -57,51 +97,11 @@
       "section": "world"
     },
     {
-      "id": "abe1efc0d9f714b4",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "section": "world"
-    },
-    {
-      "id": "f4efc6327d3401e2",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
-      "section": "world"
-    },
-    {
-      "id": "778e40f0153db4d9",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-      "section": "world"
-    },
-    {
-      "id": "863b5ae581e82e8f",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:12:38 GMT",
-      "section": "world"
-    },
-    {
       "id": "231f0c25082d2626",
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:12:28 GMT",
-      "section": "world"
-    },
-    {
-      "id": "d4d299a5fe2315f5",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
       "section": "world"
     },
     {
@@ -145,19 +145,27 @@
       "section": "world"
     },
     {
+      "id": "80b1f8fea3242c34",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:27:51 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f6331991909ed7b8",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:28:22 GMT",
+      "section": "world"
+    },
+    {
       "id": "4e3d67c685016ee3",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
       "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 23:05:29 GMT",
-      "section": "world"
-    },
-    {
-      "id": "9847d56283c04034",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 01:15:27 GMT",
       "section": "world"
     },
     {
@@ -169,28 +177,12 @@
       "section": "world"
     },
     {
-      "id": "374e92f1621e3ab5",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 01:58:10 GMT",
-      "section": "world"
-    },
-    {
       "id": "157c8fc19b5a3ae3",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 01:13:58 GMT",
       "section": "world"
-    },
-    {
-      "id": "299b219c6c0fd948",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 18:20:30 GMT",
-      "section": "science"
     },
     {
       "id": "fa1a8a4339e85bbc",
@@ -278,14 +270,6 @@
       "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
       "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 16:45:38 GMT",
-      "section": "science"
-    },
-    {
-      "id": "660eb7ba47311ead",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 06:21:05 GMT",
       "section": "science"
     },
     {
