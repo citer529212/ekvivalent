@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:36:23.471342+00:00",
+  "updated": "2026-12-21T15:13:04.686919+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,107 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "6055157d4cefa543",
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 14:30:59 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8ad5f5688b48b59e",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 13:26:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "339251766dec0dc5",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 13:08:30 GMT",
+      "section": "world"
+    },
+    {
       "id": "c6dcc552771270a9",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 22:19:15 GMT",
+      "published": "Mon, 21 Dec 2026 09:41:29 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0607d222a3241f77",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4a3bd1a27d734686",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 02:48:47 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6907129f9106a043",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 14:53:39 GMT",
+      "section": "world"
+    },
+    {
+      "id": "431c96b37230d485",
+      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 14:29:03 GMT",
+      "section": "world"
+    },
+    {
+      "id": "3dab71cd59219e47",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 13:01:36 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4431356d55b4d904",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:47:35 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d619b2ce32909553",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:15:31 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d781f7b5ba46c6fb",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:43:28 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7897fa763b3e6ea7",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:46:25 GMT",
       "section": "world"
     },
     {
@@ -25,19 +121,19 @@
       "section": "world"
     },
     {
-      "id": "4a3bd1a27d734686",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 02:48:47 GMT",
+      "id": "6e5d39d474bd6b09",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 06:10:07 GMT",
       "section": "world"
     },
     {
-      "id": "7897fa763b3e6ea7",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 02:09:25 GMT",
+      "id": "7f77c5dc4bd0dcb3",
+      "title": "China detains 60 people in diseased pork scandal",
+      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 05:06:46 GMT",
       "section": "world"
     },
     {
@@ -45,7 +141,7 @@
       "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
       "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 21:06:14 GMT",
+      "published": "Mon, 21 Dec 2026 09:28:34 GMT",
       "section": "world"
     },
     {
@@ -57,19 +153,19 @@
       "section": "world"
     },
     {
+      "id": "0c8ee9d7fbe6ec2b",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 05:29:11 GMT",
+      "section": "world"
+    },
+    {
       "id": "77d998b08e275691",
       "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
       "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
       "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 02:10:32 GMT",
-      "section": "world"
-    },
-    {
-      "id": "0607d222a3241f77",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+      "published": "Mon, 21 Dec 2026 07:25:04 GMT",
       "section": "world"
     },
     {
@@ -89,19 +185,19 @@
       "section": "world"
     },
     {
-      "id": "f301033b92724c77",
-      "title": "Jordan executes three men over deadly church shooting",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 11:32:25 GMT",
+      "id": "1e5392d13da3e606",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:31:25 GMT",
       "section": "world"
     },
     {
-      "id": "231f0c25082d2626",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 17:12:28 GMT",
+      "id": "5c275c6ece1da43f",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 06:24:40 GMT",
       "section": "world"
     },
     {
@@ -113,76 +209,12 @@
       "section": "world"
     },
     {
-      "id": "b8fd54e865d5f1dd",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:16:54 GMT",
-      "section": "world"
-    },
-    {
-      "id": "46caf4f167d91de2",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:16:22 GMT",
-      "section": "world"
-    },
-    {
-      "id": "5fb3ab95932136e5",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 07:52:54 GMT",
-      "section": "world"
-    },
-    {
-      "id": "63b195ec733b9c8c",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 14:21:37 GMT",
-      "section": "world"
-    },
-    {
-      "id": "80b1f8fea3242c34",
-      "title": "We're optimistic about the new Spanish government",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:27:51 GMT",
-      "section": "world"
-    },
-    {
-      "id": "f6331991909ed7b8",
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:28:22 GMT",
-      "section": "world"
-    },
-    {
-      "id": "4e3d67c685016ee3",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
-      "section": "world"
-    },
-    {
-      "id": "c1d9eef13a253074",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
-      "section": "world"
-    },
-    {
-      "id": "157c8fc19b5a3ae3",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-      "section": "world"
+      "id": "b9d3e32b0e415bd9",
+      "title": "How to spot the peak of the Ursid meteor shower this week",
+      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 15:00:51 GMT",
+      "section": "science"
     },
     {
       "id": "fa1a8a4339e85bbc",
@@ -257,19 +289,19 @@
       "section": "science"
     },
     {
-      "id": "28b4e425902e12fa",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:51:09 GMT",
+      "id": "f76769c78d5a2fda",
+      "title": "Sunrise vigil remembers trees felled by developers",
+      "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:10:25 GMT",
       "section": "science"
     },
     {
-      "id": "2462c72da4b7bc2e",
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 16:45:38 GMT",
+      "id": "e424156b74981cb5",
+      "title": "Beavers return to Castle Howard estate",
+      "summary": "The mother and three kits have been transported from Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 06:20:50 GMT",
       "section": "science"
     },
     {
@@ -286,14 +318,6 @@
       "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 07:05:49 GMT",
-      "section": "science"
-    },
-    {
-      "id": "a7de8fb3f0fdbacc",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 13:01:23 GMT",
       "section": "science"
     },
     {
@@ -342,6 +366,14 @@
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "4e3d67c685016ee3",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
       "section": "technology"
     },
     {
@@ -414,22 +446,6 @@
       "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
       "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 13:05:17 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "114f877197fa559c",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 10:07:16 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "c123b6bcf7af0340",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 03:28:01 GMT",
       "section": "technology"
     },
     {
