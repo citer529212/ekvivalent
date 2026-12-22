@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:57:20.854597+00:00",
+  "updated": "2026-12-22T23:03:17.247233+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,6 +9,54 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "18b09a03e6209909",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 21:08:21 GMT",
+      "section": "world"
+    },
+    {
+      "id": "51bbf9b791202b94",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+      "section": "world"
+    },
+    {
+      "id": "dbc9daa894462d63",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+      "section": "world"
+    },
+    {
+      "id": "d716f44dbb2d0c9d",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 21:32:03 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7b1def862e29212b",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 17:58:06 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8ae9760aafa5f600",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+      "section": "world"
+    },
+    {
       "id": "9c4ed2d272b24054",
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
@@ -17,27 +65,27 @@
       "section": "world"
     },
     {
-      "id": "8ae9760aafa5f600",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:47:12 GMT",
-      "section": "world"
-    },
-    {
-      "id": "584ed3669dfae413",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-      "section": "world"
-    },
-    {
       "id": "673edea9ba5f3ab7",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:11:00 GMT",
+      "published": "Tue, 22 Dec 2026 22:17:03 GMT",
+      "section": "world"
+    },
+    {
+      "id": "ef1d3e2f4e32db9b",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "dfd84b20bf95e9d3",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 17:11:51 GMT",
       "section": "world"
     },
     {
@@ -49,22 +97,6 @@
       "section": "world"
     },
     {
-      "id": "415280fbc8c553c7",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:56:42 GMT",
-      "section": "world"
-    },
-    {
-      "id": "efa63e8ccad9d747",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:44:31 GMT",
-      "section": "world"
-    },
-    {
       "id": "30092d08d065c14a",
       "title": "India bans foreigners from joining anti-government protests",
       "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
@@ -73,11 +105,11 @@
       "section": "world"
     },
     {
-      "id": "6b8cd4d02badc4eb",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:40:09 GMT",
+      "id": "b92e44493f5db599",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 18:05:19 GMT",
       "section": "world"
     },
     {
@@ -89,6 +121,22 @@
       "section": "world"
     },
     {
+      "id": "415280fbc8c553c7",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 11:56:42 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6b8cd4d02badc4eb",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 17:38:10 GMT",
+      "section": "world"
+    },
+    {
       "id": "099b41f740ac40da",
       "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
       "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
@@ -97,67 +145,11 @@
       "section": "world"
     },
     {
-      "id": "18b09a03e6209909",
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:42:34 GMT",
-      "section": "world"
-    },
-    {
       "id": "23b6d67c74e2bcae",
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 02:55:57 GMT",
-      "section": "world"
-    },
-    {
-      "id": "372f7bf9a7e8abaf",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 17:59:27 GMT",
-      "section": "world"
-    },
-    {
-      "id": "5308a1c2b685022e",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 18:58:37 GMT",
-      "section": "world"
-    },
-    {
-      "id": "1ee7a3ad851236fb",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 16:47:35 GMT",
-      "section": "world"
-    },
-    {
-      "id": "6907129f9106a043",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 22:46:57 GMT",
-      "section": "world"
-    },
-    {
-      "id": "339251766dec0dc5",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 13:08:30 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8ad5f5688b48b59e",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 13:26:08 GMT",
       "section": "world"
     },
     {
@@ -207,6 +199,46 @@
       "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 00:16:54 GMT",
       "section": "world"
+    },
+    {
+      "id": "46caf4f167d91de2",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:16:22 GMT",
+      "section": "world"
+    },
+    {
+      "id": "65de2e2eca19eade",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 21:24:46 GMT",
+      "section": "science"
+    },
+    {
+      "id": "5e8480f72e4a0335",
+      "title": "Severe storm to cause major holiday disruption in the US",
+      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 19:30:55 GMT",
+      "section": "science"
+    },
+    {
+      "id": "45dcd58c20fa40fb",
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 18:26:43 GMT",
+      "section": "science"
+    },
+    {
+      "id": "27c766ab67cc14cb",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 15:02:11 GMT",
+      "section": "science"
     },
     {
       "id": "92d590fe938d8a42",
@@ -265,46 +297,6 @@
       "section": "science"
     },
     {
-      "id": "299b219c6c0fd948",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 18:20:30 GMT",
-      "section": "science"
-    },
-    {
-      "id": "fa1a8a4339e85bbc",
-      "title": "Discovering birdsong's secret language during my painful year",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
-      "section": "science"
-    },
-    {
-      "id": "e6bf2665b2c4a5ce",
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "summary": "Parts of the country were under drought status for a total of 148 days.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:17:14 GMT",
-      "section": "science"
-    },
-    {
-      "id": "1ca92453e84336ae",
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 17:01:26 GMT",
-      "section": "science"
-    },
-    {
-      "id": "dfee04f9c211a56c",
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 12:34:50 GMT",
-      "section": "science"
-    },
-    {
       "id": "29d098a3a1dae7f0",
       "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
       "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
@@ -345,11 +337,11 @@
       "section": "science"
     },
     {
-      "id": "b7f78c241f5bf146",
-      "title": "Galaxy discovery casts light on how stars form",
-      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 16:10:04 GMT",
+      "id": "e6bf2665b2c4a5ce",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 19:17:14 GMT",
       "section": "science"
     },
     {
@@ -359,6 +351,22 @@
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 16:38:34 GMT",
       "section": "science"
+    },
+    {
+      "id": "efa63e8ccad9d747",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 17:21:29 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "6907129f9106a043",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 22:46:57 GMT",
+      "section": "technology"
     },
     {
       "id": "c8068779d253e3f5",
@@ -433,6 +441,14 @@
       "section": "technology"
     },
     {
+      "id": "a842b8e53e6ba333",
+      "title": "Tech Life",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 22:30:00 GMT",
+      "section": "technology"
+    },
+    {
       "id": "3a10e1099c1ee754",
       "title": "Tech Life",
       "summary": "A music streaming platform is banning fully AI-generated content.",
@@ -457,14 +473,6 @@
       "section": "technology"
     },
     {
-      "id": "3d8f05f75b9061b9",
-      "title": "Tech Life",
-      "summary": "Experts from around the world plot the progress of AI development every five years.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 24 Nov 2026 21:00:00 GMT",
-      "section": "technology"
-    },
-    {
       "id": "bae3f6c690142d01",
       "title": "Tech Now",
       "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
@@ -475,7 +483,7 @@
     {
       "id": "eea4f001a98d24cd",
       "title": "Tech Now",
-      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 01:00:00 GMT",
       "section": "technology"
