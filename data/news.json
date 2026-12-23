@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:03:17.247233+00:00",
+  "updated": "2026-12-23T05:57:59.389399+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -10,10 +10,42 @@
   "articles": [
     {
       "id": "18b09a03e6209909",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:08:21 GMT",
+      "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+      "section": "world"
+    },
+    {
+      "id": "40feb4f72b6a9813",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 02:16:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "5600293d04d4c9aa",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:54:52 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f3274dff81c8affe",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:36:26 GMT",
+      "section": "world"
+    },
+    {
+      "id": "ff5eba56c99a1497",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:18:57 GMT",
       "section": "world"
     },
     {
@@ -25,35 +57,19 @@
       "section": "world"
     },
     {
-      "id": "dbc9daa894462d63",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+      "id": "7cc90ea7a0d81ce4",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 23:17:10 GMT",
       "section": "world"
     },
     {
-      "id": "d716f44dbb2d0c9d",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:32:03 GMT",
-      "section": "world"
-    },
-    {
-      "id": "7b1def862e29212b",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:58:06 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8ae9760aafa5f600",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+      "id": "546623d2ce7b0b57",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:23:56 GMT",
       "section": "world"
     },
     {
@@ -62,6 +78,22 @@
       "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 12:57:35 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e54b0d3481dfe9a6",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:24:28 GMT",
+      "section": "world"
+    },
+    {
+      "id": "2be8b14d47b92e16",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:03:02 GMT",
       "section": "world"
     },
     {
@@ -78,6 +110,14 @@
       "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "dbc9daa894462d63",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
       "section": "world"
     },
     {
@@ -169,51 +209,27 @@
       "section": "world"
     },
     {
-      "id": "1e5392d13da3e606",
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 12:31:25 GMT",
-      "section": "world"
-    },
-    {
-      "id": "5c275c6ece1da43f",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 06:24:40 GMT",
-      "section": "world"
-    },
-    {
-      "id": "89a53e119fa4c38c",
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 16:23:27 GMT",
-      "section": "world"
-    },
-    {
-      "id": "b8fd54e865d5f1dd",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:16:54 GMT",
-      "section": "world"
-    },
-    {
-      "id": "46caf4f167d91de2",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:16:22 GMT",
-      "section": "world"
-    },
-    {
       "id": "65de2e2eca19eade",
       "title": "Severe weather threatens busy US holiday travel",
       "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:24:46 GMT",
+      "published": "Wed, 23 Dec 2026 03:45:09 GMT",
+      "section": "science"
+    },
+    {
+      "id": "25bc8c6ca45985ef",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:19:18 GMT",
+      "section": "science"
+    },
+    {
+      "id": "151326d51d33ba28",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:10:34 GMT",
       "section": "science"
     },
     {
@@ -281,22 +297,6 @@
       "section": "science"
     },
     {
-      "id": "b9d3e32b0e415bd9",
-      "title": "How to spot the peak of the Ursid meteor shower this week",
-      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 15:00:51 GMT",
-      "section": "science"
-    },
-    {
-      "id": "4431356d55b4d904",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 12:47:35 GMT",
-      "section": "science"
-    },
-    {
       "id": "29d098a3a1dae7f0",
       "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
       "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
@@ -329,14 +329,6 @@
       "section": "science"
     },
     {
-      "id": "3415e5aec073b63a",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 03:30:59 GMT",
-      "section": "science"
-    },
-    {
       "id": "e6bf2665b2c4a5ce",
       "title": "Wales' longest drought in 20 years comes to an end",
       "summary": "Parts of the country were under drought status for a total of 148 days.",
@@ -351,6 +343,14 @@
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 16:38:34 GMT",
       "section": "science"
+    },
+    {
+      "id": "024544b0386d51d9",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:01:37 GMT",
+      "section": "technology"
     },
     {
       "id": "efa63e8ccad9d747",
@@ -433,18 +433,10 @@
       "section": "technology"
     },
     {
-      "id": "868651828eac864b",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 02:13:28 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "a842b8e53e6ba333",
+      "id": "6c97203d76598be5",
       "title": "Tech Life",
       "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 22:30:00 GMT",
       "section": "technology"
     },
