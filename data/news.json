@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:57:05.804690+00:00",
+  "updated": "2026-12-25T13:42:46.993485+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -10,10 +10,10 @@
   "articles": [
     {
       "id": "523362927da6fdee",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 05:56:40 GMT",
+      "published": "Fri, 25 Dec 2026 13:03:48 GMT",
       "section": "world"
     },
     {
@@ -209,6 +209,22 @@
       "section": "world"
     },
     {
+      "id": "1c664f2b5312d482",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 13:26:26 GMT",
+      "section": "science"
+    },
+    {
+      "id": "0b003219b2cfd651",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 09:14:22 GMT",
+      "section": "science"
+    },
+    {
       "id": "08b3d7fc9fd06275",
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
@@ -219,7 +235,7 @@
     {
       "id": "178fd44739dc7088",
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island.",
       "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 22:02:12 GMT",
       "section": "science"
@@ -273,19 +289,11 @@
       "section": "science"
     },
     {
-      "id": "45dcd58c20fa40fb",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:18:51 GMT",
-      "section": "science"
-    },
-    {
-      "id": "92d590fe938d8a42",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 09:18:38 GMT",
+      "id": "0339a7afb41ad3a3",
+      "title": "How the West's new animal arrivals are settling in",
+      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 08:32:25 GMT",
       "section": "science"
     },
     {
@@ -321,14 +329,6 @@
       "section": "science"
     },
     {
-      "id": "f21f03665274be2a",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 01:03:42 GMT",
-      "section": "science"
-    },
-    {
       "id": "d4103f1083f655b7",
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
@@ -343,6 +343,14 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 11:39:33 GMT",
       "section": "science"
+    },
+    {
+      "id": "6e48c1f1e40fa634",
+      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 12:50:42 GMT",
+      "section": "technology"
     },
     {
       "id": "3a613b3d692e11f8",
@@ -414,14 +422,6 @@
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 00:40:33 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "4e3d67c685016ee3",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
       "section": "technology"
     },
     {
