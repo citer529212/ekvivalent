@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:58:52.347069+00:00",
+  "updated": "2026-12-26T21:47:29.657522+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -10,10 +10,58 @@
   "articles": [
     {
       "id": "1a50a51f4c0107d9",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 09:35:19 GMT",
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "section": "world"
+    },
+    {
+      "id": "41a07f670976962d",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "c6caf96f59b1a341",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+      "section": "world"
+    },
+    {
+      "id": "ca00577a794f4e33",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "section": "world"
+    },
+    {
+      "id": "71a67b355a98c127",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a0c3d31fea72fdaa",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT",
+      "section": "world"
+    },
+    {
+      "id": "458577b4eab5d0f2",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT",
       "section": "world"
     },
     {
@@ -21,55 +69,7 @@
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
-      "section": "world"
-    },
-    {
-      "id": "cfb81bea2bb9a5d5",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 05:10:00 GMT",
-      "section": "world"
-    },
-    {
-      "id": "1c664f2b5312d482",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "section": "world"
-    },
-    {
-      "id": "4a003715848de2c5",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:22:28 GMT",
-      "section": "world"
-    },
-    {
-      "id": "274d21c865fa8953",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 21:01:04 GMT",
-      "section": "world"
-    },
-    {
-      "id": "0fdfdd748c105bf0",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 17:42:42 GMT",
-      "section": "world"
-    },
-    {
-      "id": "59b51fad02ca6d22",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 07:05:51 GMT",
+      "published": "Sat, 26 Dec 2026 15:19:58 GMT",
       "section": "world"
     },
     {
@@ -81,11 +81,67 @@
       "section": "world"
     },
     {
+      "id": "cfb81bea2bb9a5d5",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 05:10:00 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7ae4a142137a5613",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:02:20 GMT",
+      "section": "world"
+    },
+    {
+      "id": "274d21c865fa8953",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+      "section": "world"
+    },
+    {
+      "id": "59b51fad02ca6d22",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 07:05:51 GMT",
+      "section": "world"
+    },
+    {
+      "id": "1c664f2b5312d482",
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 15:12:08 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4a003715848de2c5",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 00:22:28 GMT",
+      "section": "world"
+    },
+    {
       "id": "75e52bf72b46c732",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 19:26:38 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0fdfdd748c105bf0",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 17:42:42 GMT",
       "section": "world"
     },
     {
@@ -121,27 +177,11 @@
       "section": "world"
     },
     {
-      "id": "e27dca1367a77838",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:40:54 GMT",
-      "section": "world"
-    },
-    {
-      "id": "c3485574c9b7bab6",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 14:22:48 GMT",
-      "section": "world"
-    },
-    {
-      "id": "b87f615ace2a4207",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:31:12 GMT",
+      "id": "173c2179f3844891",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 20:33:37 GMT",
       "section": "world"
     },
     {
@@ -166,46 +206,6 @@
       "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 22:55:49 GMT",
-      "section": "world"
-    },
-    {
-      "id": "1e16c98ee57fbfa1",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 17:33:06 GMT",
-      "section": "world"
-    },
-    {
-      "id": "b4b7d56e693152fe",
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 02:46:24 GMT",
-      "section": "world"
-    },
-    {
-      "id": "898bbb4544b9be5b",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:55:53 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2413644003ad6924",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:09:13 GMT",
-      "section": "world"
-    },
-    {
-      "id": "3fcff874eb77be04",
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:02:53 GMT",
       "section": "world"
     },
     {
@@ -254,6 +254,14 @@
       "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 14:53:43 GMT",
+      "section": "science"
+    },
+    {
+      "id": "c3485574c9b7bab6",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 14:22:48 GMT",
       "section": "science"
     },
     {
@@ -342,6 +350,14 @@
       "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
       "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 00:15:05 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "e27dca1367a77838",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 16:40:54 GMT",
       "section": "technology"
     },
     {
