@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:41:43.875020+00:00",
+  "updated": "2026-12-27T13:12:40.203208+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -10,26 +10,34 @@
   "articles": [
     {
       "id": "c6caf96f59b1a341",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 05:17:18 GMT",
+      "published": "Sun, 27 Dec 2026 12:53:59 GMT",
       "section": "world"
     },
     {
       "id": "e986c20bd5d1efc5",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "published": "Sun, 27 Dec 2026 09:13:58 GMT",
       "section": "world"
     },
     {
-      "id": "1a50a51f4c0107d9",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "id": "bb28e622952efd44",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4a0095544ef7f406",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 12:01:12 GMT",
       "section": "world"
     },
     {
@@ -41,35 +49,19 @@
       "section": "world"
     },
     {
-      "id": "ca00577a794f4e33",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 19:03:59 GMT",
-      "section": "world"
-    },
-    {
       "id": "71a67b355a98c127",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 23:03:13 GMT",
+      "published": "Sun, 27 Dec 2026 09:18:03 GMT",
       "section": "world"
     },
     {
       "id": "393d1392e4441ab8",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 05:20:03 GMT",
-      "section": "world"
-    },
-    {
-      "id": "458577b4eab5d0f2",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+      "published": "Sun, 27 Dec 2026 07:26:19 GMT",
       "section": "world"
     },
     {
@@ -81,6 +73,22 @@
       "section": "world"
     },
     {
+      "id": "ca00577a794f4e33",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT",
+      "section": "world"
+    },
+    {
+      "id": "458577b4eab5d0f2",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+      "section": "world"
+    },
+    {
       "id": "fa9a80dae9c5fcbd",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
@@ -89,11 +97,11 @@
       "section": "world"
     },
     {
-      "id": "46fd93d8e7105cd8",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 12:10:29 GMT",
+      "id": "1a50a51f4c0107d9",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
       "section": "world"
     },
     {
@@ -102,6 +110,14 @@
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 05:10:00 GMT",
+      "section": "world"
+    },
+    {
+      "id": "46fd93d8e7105cd8",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 12:10:29 GMT",
       "section": "world"
     },
     {
@@ -193,20 +209,12 @@
       "section": "world"
     },
     {
-      "id": "f87ae7335213cf90",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 03:50:18 GMT",
-      "section": "world"
-    },
-    {
-      "id": "93bbc32f5d40645e",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:53:56 GMT",
-      "section": "world"
+      "id": "91f90098d1e3f2de",
+      "title": "Can putting away digital screens make for a happier life?",
+      "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 06:38:24 GMT",
+      "section": "science"
     },
     {
       "id": "0b003219b2cfd651",
@@ -297,11 +305,27 @@
       "section": "science"
     },
     {
-      "id": "65de2e2eca19eade",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:54:11 GMT",
+      "id": "774cc7d0a85a2f3d",
+      "title": "New Manx scheme could pay landowners to help nature",
+      "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 07:17:44 GMT",
+      "section": "science"
+    },
+    {
+      "id": "69ae052cc3a0fc58",
+      "title": "Beavers and their baby create new wetland habitat",
+      "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 07:14:48 GMT",
+      "section": "science"
+    },
+    {
+      "id": "7a3e06257f5a023e",
+      "title": "Rise in rare bird sightings part of climate change",
+      "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 07:08:19 GMT",
       "section": "science"
     },
     {
@@ -321,43 +345,19 @@
       "section": "science"
     },
     {
-      "id": "f211be909e473666",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:25:25 GMT",
+      "id": "8914d9820a310824",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 09:22:35 GMT",
       "section": "science"
     },
     {
-      "id": "1961be6d196427e7",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:04:36 GMT",
-      "section": "science"
-    },
-    {
-      "id": "29d098a3a1dae7f0",
-      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-      "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
-      "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 06:04:16 GMT",
-      "section": "science"
-    },
-    {
-      "id": "d4103f1083f655b7",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:52:12 GMT",
-      "section": "science"
-    },
-    {
-      "id": "0a1dd59e745f1c67",
-      "title": "Christmas supermoon shines in festive skies",
-      "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 11:39:33 GMT",
+      "id": "45dcd58c20fa40fb",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 10:18:51 GMT",
       "section": "science"
     },
     {
@@ -374,6 +374,14 @@
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 16:40:54 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "d4103f1083f655b7",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:52:12 GMT",
       "section": "technology"
     },
     {
