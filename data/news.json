@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:01:49.121807+00:00",
+  "updated": "2026-12-29T19:55:43.386914+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,6 +9,14 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "46dddb6a9b111b6d",
+      "title": "US strike on Havana in maps and images",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:34:52 GMT",
+      "section": "world"
+    },
+    {
       "id": "a247bfb63603bdb3",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
@@ -17,35 +25,43 @@
       "section": "world"
     },
     {
-      "id": "80787b264e9098e9",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 00:02:30 GMT",
+      "id": "e0bd4df9d5595a2e",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 14:27:41 GMT",
       "section": "world"
     },
     {
-      "id": "5b2342bdcf9f7eeb",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+      "id": "0528056fec38607e",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 17:54:00 GMT",
       "section": "world"
     },
     {
-      "id": "dc51141fde8b7046",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 05:11:42 GMT",
+      "id": "1b86ecdae86d9f08",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 11:19:52 GMT",
       "section": "world"
     },
     {
-      "id": "28d1fc357e9e74a7",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 19:00:14 GMT",
+      "id": "86c2683b514381ac",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 18:33:55 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e5a7922554fce0f0",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:52:30 GMT",
       "section": "world"
     },
     {
@@ -54,6 +70,14 @@
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "dc51141fde8b7046",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 11:22:35 GMT",
       "section": "world"
     },
     {
@@ -70,6 +94,14 @@
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+      "section": "world"
+    },
+    {
+      "id": "80787b264e9098e9",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 00:02:30 GMT",
       "section": "world"
     },
     {
@@ -105,6 +137,14 @@
       "section": "world"
     },
     {
+      "id": "28d1fc357e9e74a7",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 19:00:14 GMT",
+      "section": "world"
+    },
+    {
       "id": "d57ee52324591aed",
       "title": "Historic Paris BHV department store closes after 170 years",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
@@ -113,11 +153,27 @@
       "section": "world"
     },
     {
-      "id": "e986c20bd5d1efc5",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 09:13:58 GMT",
+      "id": "31a0fa3d3e88bd61",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 17:48:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "bf1d05f15d7d7363",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 16:44:33 GMT",
+      "section": "world"
+    },
+    {
+      "id": "363fc9a8fb55922f",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 19:52:02 GMT",
       "section": "world"
     },
     {
@@ -126,30 +182,6 @@
       "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
       "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 01:01:47 GMT",
-      "section": "world"
-    },
-    {
-      "id": "e0e31a33b9d63fc9",
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 14:47:15 GMT",
-      "section": "world"
-    },
-    {
-      "id": "a562a9fc46c6af53",
-      "title": "Why has the US launched an attack on Cuba?",
-      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 14:19:07 GMT",
-      "section": "world"
-    },
-    {
-      "id": "ec64a579361922cd",
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 12:07:00 GMT",
       "section": "world"
     },
     {
@@ -165,32 +197,24 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 05:18:53 GMT",
+      "published": "Tue, 29 Dec 2026 19:26:38 GMT",
       "section": "world"
     },
     {
-      "id": "6bb899dae7ab6626",
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 00:08:40 GMT",
+      "id": "19ada26b9b1cd709",
+      "title": "How the rivalry between the US and Cuba began",
+      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 15:02:48 GMT",
       "section": "world"
     },
     {
-      "id": "6df4c9ea2c04903b",
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 00:03:03 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8201378f02f68fa4",
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 23:05:52 GMT",
-      "section": "world"
+      "id": "998b0be08ccfddb0",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 18:15:14 GMT",
+      "section": "science"
     },
     {
       "id": "2f209d5af1899019",
@@ -273,19 +297,11 @@
       "section": "science"
     },
     {
-      "id": "b95846e706c2f61a",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT",
-      "section": "science"
-    },
-    {
-      "id": "854b1b48a2420701",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 18:33:42 GMT",
+      "id": "9f3e89c58ceda8a3",
+      "title": "Wildlife shelter to honour farmer",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 08:11:52 GMT",
       "section": "science"
     },
     {
@@ -313,11 +329,11 @@
       "section": "science"
     },
     {
-      "id": "0339a7afb41ad3a3",
-      "title": "How the West's new animal arrivals are settling in",
-      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:32:25 GMT",
+      "id": "0a87f028391a9550",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 07:06:39 GMT",
       "section": "science"
     },
     {
