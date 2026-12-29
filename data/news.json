@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:25:02.964474+00:00",
+  "updated": "2026-12-29T07:01:49.121807+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,35 +9,43 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "86927aa3d9988afa",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+      "id": "a247bfb63603bdb3",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 01:41:10 GMT",
       "section": "world"
     },
     {
-      "id": "6263e927d1d273a5",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+      "id": "80787b264e9098e9",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 00:02:30 GMT",
       "section": "world"
     },
     {
-      "id": "c324f4808337d4d9",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "id": "5b2342bdcf9f7eeb",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 20:03:17 GMT",
       "section": "world"
     },
     {
-      "id": "aa1b5f8143bb5033",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "id": "dc51141fde8b7046",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 05:11:42 GMT",
+      "section": "world"
+    },
+    {
+      "id": "28d1fc357e9e74a7",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 19:00:14 GMT",
       "section": "world"
     },
     {
@@ -66,7 +74,7 @@
     },
     {
       "id": "4dce5960e0102786",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 07:15:27 GMT",
@@ -113,11 +121,11 @@
       "section": "world"
     },
     {
-      "id": "4a0095544ef7f406",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 12:01:12 GMT",
+      "id": "a12f5c64690e9bb7",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 01:01:47 GMT",
       "section": "world"
     },
     {
@@ -145,11 +153,11 @@
       "section": "world"
     },
     {
-      "id": "3e32b5646a69330d",
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 09:35:35 GMT",
+      "id": "1749fdbcff83cb1b",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 02:49:28 GMT",
       "section": "world"
     },
     {
@@ -157,7 +165,15 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 20:28:25 GMT",
+      "published": "Tue, 29 Dec 2026 05:18:53 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6bb899dae7ab6626",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 00:08:40 GMT",
       "section": "world"
     },
     {
@@ -177,20 +193,12 @@
       "section": "world"
     },
     {
-      "id": "b4b7d56e693152fe",
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 02:46:24 GMT",
-      "section": "world"
-    },
-    {
-      "id": "2413644003ad6924",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:09:13 GMT",
-      "section": "world"
+      "id": "2f209d5af1899019",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 06:58:34 GMT",
+      "section": "science"
     },
     {
       "id": "e36eba0260e551e7",
@@ -281,14 +289,6 @@
       "section": "science"
     },
     {
-      "id": "abc6ce23d96df4b8",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 14:53:43 GMT",
-      "section": "science"
-    },
-    {
       "id": "774cc7d0a85a2f3d",
       "title": "New Manx scheme could pay landowners to help nature",
       "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
@@ -321,14 +321,6 @@
       "section": "science"
     },
     {
-      "id": "07be282725adda61",
-      "title": "Beavers return to valley after 500-year absence",
-      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 06:17:34 GMT",
-      "section": "science"
-    },
-    {
       "id": "9fd053d08154d1dc",
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
@@ -353,12 +345,20 @@
       "section": "science"
     },
     {
-      "id": "45dcd58c20fa40fb",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:18:51 GMT",
-      "section": "science"
+      "id": "c6b098d3d3ffa203",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 01:44:59 GMT",
+      "section": "technology"
+    },
+    {
+      "id": "c324f4808337d4d9",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "section": "technology"
     },
     {
       "id": "cd0b26629de9e144",
@@ -446,14 +446,6 @@
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 02:55:57 GMT",
-      "section": "technology"
-    },
-    {
-      "id": "6907129f9106a043",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 22:46:57 GMT",
       "section": "technology"
     },
     {
