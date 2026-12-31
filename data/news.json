@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:38:39.055532+00:00",
+  "updated": "2026-12-31T23:34:32.334611+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,35 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "15372f75db46864e",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 23:26:28 GMT",
+      "section": "world"
+    },
+    {
+      "id": "7f0306afe8793d1c",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 21:09:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e683747af9ea2d33",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 21:46:27 GMT",
+      "section": "world"
+    },
+    {
       "id": "ada96f44d1c571ea",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 13:29:33 GMT",
+      "published": "Thu, 31 Dec 2026 17:53:40 GMT",
       "section": "world"
     },
     {
@@ -26,18 +50,18 @@
     },
     {
       "id": "4ac98e53006750fd",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:25:36 GMT",
+      "published": "Thu, 31 Dec 2026 20:15:31 GMT",
       "section": "world"
     },
     {
-      "id": "3461cff3f5e5c450",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+      "id": "11e47b53d3cb96ba",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 17:09:13 GMT",
       "section": "world"
     },
     {
@@ -46,14 +70,6 @@
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "section": "world"
-    },
-    {
-      "id": "a3023d75828d083c",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:11:44 GMT",
       "section": "world"
     },
     {
@@ -70,6 +86,14 @@
       "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 10:52:37 GMT",
+      "section": "world"
+    },
+    {
+      "id": "a3023d75828d083c",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:11:44 GMT",
       "section": "world"
     },
     {
@@ -131,9 +155,9 @@
     {
       "id": "f07a8e33ca9e605f",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 02:19:56 GMT",
+      "published": "Thu, 31 Dec 2026 18:59:27 GMT",
       "section": "world"
     },
     {
@@ -185,28 +209,12 @@
       "section": "world"
     },
     {
-      "id": "c94bac1ba151f825",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 17:50:01 GMT",
-      "section": "world"
-    },
-    {
-      "id": "ca8471ef906928b7",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "section": "world"
-    },
-    {
-      "id": "211fcc62cc83e8a2",
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 19:59:03 GMT",
-      "section": "world"
+      "id": "0218f56f5b7d9da6",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 19:11:20 GMT",
+      "section": "science"
     },
     {
       "id": "fea5adb0b3b4c43b",
@@ -289,11 +297,11 @@
       "section": "science"
     },
     {
-      "id": "e36eba0260e551e7",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 14:16:14 GMT",
+      "id": "60afe9b4a72e4cdf",
+      "title": "Wildcats breed in England for first time in a century",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 16:30:59 GMT",
       "section": "science"
     },
     {
@@ -329,14 +337,6 @@
       "section": "science"
     },
     {
-      "id": "fbbd7ee391812405",
-      "title": "What is the state of wildlife and nature in the West?",
-      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 06:20:43 GMT",
-      "section": "science"
-    },
-    {
       "id": "ed76e7b805b7f517",
       "title": "Astronaut wants to inspire more girls into space",
       "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
@@ -367,6 +367,14 @@
       "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 19:07:14 GMT",
       "section": "science"
+    },
+    {
+      "id": "ca8471ef906928b7",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 10:47:35 GMT",
+      "section": "technology"
     },
     {
       "id": "c6b098d3d3ffa203",
