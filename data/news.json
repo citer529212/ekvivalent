@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:50:00.948692+00:00",
+  "updated": "2027-01-01T19:49:49.359080+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,67 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "174385392d9621a8",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+      "id": "6dd555cc3a30172d",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0f6c73c345781c3e",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4761c0f5fb6e0cce",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "section": "world"
+    },
+    {
+      "id": "0f1d1b94c6bded7b",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 16:22:45 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6f7ab794be5b8f72",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "section": "world"
+    },
+    {
+      "id": "157a93b234be8f32",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 19:10:11 GMT",
+      "section": "world"
+    },
+    {
+      "id": "794e4c354d445ab7",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT",
+      "section": "world"
+    },
+    {
+      "id": "4af59a20ddcbb37e",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 19:12:43 GMT",
       "section": "world"
     },
     {
@@ -25,35 +81,19 @@
       "section": "world"
     },
     {
-      "id": "7f0306afe8793d1c",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT",
-      "section": "world"
-    },
-    {
-      "id": "e683747af9ea2d33",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:46:27 GMT",
-      "section": "world"
-    },
-    {
-      "id": "8b578f75cf3c4ecd",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 02:52:11 GMT",
-      "section": "world"
-    },
-    {
       "id": "f5c3bd0675389c9e",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
       "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 01:08:55 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8b578f75cf3c4ecd",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 16:37:30 GMT",
       "section": "world"
     },
     {
@@ -169,44 +209,36 @@
       "section": "world"
     },
     {
-      "id": "f07a8e33ca9e605f",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 02:43:08 GMT",
-      "section": "world"
+      "id": "19b5a6ab3344eea7",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 19:31:21 GMT",
+      "section": "science"
     },
     {
-      "id": "22fd0c9c006e0e74",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:32:19 GMT",
-      "section": "world"
+      "id": "174385392d9621a8",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 18:29:39 GMT",
+      "section": "science"
     },
     {
-      "id": "6cc44bfcea6df295",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 08:25:19 GMT",
-      "section": "world"
+      "id": "ada96f44d1c571ea",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:44:05 GMT",
+      "section": "science"
     },
     {
-      "id": "3ce67dbff0207809",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:30:30 GMT",
-      "section": "world"
-    },
-    {
-      "id": "3089f8c7e3e9069e",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:28:38 GMT",
-      "section": "world"
+      "id": "fea5adb0b3b4c43b",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:42:07 GMT",
+      "section": "science"
     },
     {
       "id": "31c0d81c44e2184c",
@@ -217,11 +249,11 @@
       "section": "science"
     },
     {
-      "id": "fea5adb0b3b4c43b",
-      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 04:01:24 GMT",
+      "id": "f07a8e33ca9e605f",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 02:43:08 GMT",
       "section": "science"
     },
     {
@@ -230,14 +262,6 @@
       "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
       "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 19:11:20 GMT",
-      "section": "science"
-    },
-    {
-      "id": "ada96f44d1c571ea",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 17:53:40 GMT",
       "section": "science"
     },
     {
@@ -273,19 +297,11 @@
       "section": "science"
     },
     {
-      "id": "86c2683b514381ac",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:01:59 GMT",
-      "section": "science"
-    },
-    {
-      "id": "664f2a20c7f0e5fe",
-      "title": "How raising cows taught city school kids about their food",
-      "summary": "How four city school teenagers raised calves and took them to the abattoir",
-      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 07:25:07 GMT",
+      "id": "1cb010cc809bbe50",
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 07:14:50 GMT",
       "section": "science"
     },
     {
@@ -318,14 +334,6 @@
       "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
       "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 14:14:11 GMT",
-      "section": "science"
-    },
-    {
-      "id": "8541aed9bbc42345",
-      "title": "New woodland on course for half a million trees",
-      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:19:59 GMT",
       "section": "science"
     },
     {
@@ -367,6 +375,14 @@
       "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 06:58:34 GMT",
       "section": "science"
+    },
+    {
+      "id": "22fd0c9c006e0e74",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 15:32:19 GMT",
+      "section": "technology"
     },
     {
       "id": "ca8471ef906928b7",
