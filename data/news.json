@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:34:32.334611+00:00",
+  "updated": "2027-01-01T06:50:00.948692+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,11 +9,19 @@
   "unavailable": [],
   "articles": [
     {
+      "id": "174385392d9621a8",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+      "section": "world"
+    },
+    {
       "id": "15372f75db46864e",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 23:26:28 GMT",
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT",
       "section": "world"
     },
     {
@@ -33,19 +41,19 @@
       "section": "world"
     },
     {
-      "id": "ada96f44d1c571ea",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+      "id": "8b578f75cf3c4ecd",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 02:52:11 GMT",
       "section": "world"
     },
     {
-      "id": "8dd6e856996f492c",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "id": "f5c3bd0675389c9e",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 01:08:55 GMT",
       "section": "world"
     },
     {
@@ -54,6 +62,14 @@
       "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 20:15:31 GMT",
+      "section": "world"
+    },
+    {
+      "id": "8dd6e856996f492c",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
       "section": "world"
     },
     {
@@ -157,7 +173,7 @@
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 18:59:27 GMT",
+      "published": "Fri, 01 Jan 2027 02:43:08 GMT",
       "section": "world"
     },
     {
@@ -193,20 +209,20 @@
       "section": "world"
     },
     {
-      "id": "778be0e5044e225c",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:50:23 GMT",
-      "section": "world"
+      "id": "31c0d81c44e2184c",
+      "title": "Meteor shower to light up sky",
+      "summary": "Meteor shower lights up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 06:39:03 GMT",
+      "section": "science"
     },
     {
-      "id": "1afc445574e60860",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:51:21 GMT",
-      "section": "world"
+      "id": "fea5adb0b3b4c43b",
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 04:01:24 GMT",
+      "section": "science"
     },
     {
       "id": "0218f56f5b7d9da6",
@@ -217,11 +233,11 @@
       "section": "science"
     },
     {
-      "id": "fea5adb0b3b4c43b",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:34:04 GMT",
+      "id": "ada96f44d1c571ea",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 17:53:40 GMT",
       "section": "science"
     },
     {
@@ -273,30 +289,6 @@
       "section": "science"
     },
     {
-      "id": "957574ad63e8308f",
-      "title": "'The space mission that's kept me awake at night'",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 06:05:25 GMT",
-      "section": "science"
-    },
-    {
-      "id": "998b0be08ccfddb0",
-      "title": "Flooding and power outages as storms hit US coasts",
-      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 18:15:14 GMT",
-      "section": "science"
-    },
-    {
-      "id": "2f209d5af1899019",
-      "title": "Cushendun teenager joins project to save hometown coastline",
-      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 06:58:34 GMT",
-      "section": "science"
-    },
-    {
       "id": "60afe9b4a72e4cdf",
       "title": "Wildcats breed in England for first time in a century",
       "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
@@ -345,6 +337,14 @@
       "section": "science"
     },
     {
+      "id": "957574ad63e8308f",
+      "title": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "section": "science"
+    },
+    {
       "id": "0a87f028391a9550",
       "title": "'Fireball' meteor shower to end the year and start 2027",
       "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
@@ -361,11 +361,11 @@
       "section": "science"
     },
     {
-      "id": "9fe92311189ab962",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 19:07:14 GMT",
+      "id": "2f209d5af1899019",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 06:58:34 GMT",
       "section": "science"
     },
     {
