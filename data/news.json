@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:06:41.832074+00:00",
+  "updated": "2027-01-02T13:39:32.661897+00:00",
   "source": "BBC News RSS",
   "feeds": {
     "world": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -9,24 +9,32 @@
   "unavailable": [],
   "articles": [
     {
-      "id": "6dd555cc3a30172d",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "id": "0c5681c962db15ac",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 13:36:05 GMT",
       "section": "world"
     },
     {
-      "id": "0f6c73c345781c3e",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+      "id": "6f7d3211d5f6c543",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+      "section": "world"
+    },
+    {
+      "id": "e60b0ab2184261ce",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 06:53:12 GMT",
       "section": "world"
     },
     {
       "id": "4761c0f5fb6e0cce",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 18:18:02 GMT",
@@ -41,35 +49,11 @@
       "section": "world"
     },
     {
-      "id": "6f7ab794be5b8f72",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 15:21:46 GMT",
-      "section": "world"
-    },
-    {
-      "id": "157a93b234be8f32",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 23:42:46 GMT",
-      "section": "world"
-    },
-    {
-      "id": "794e4c354d445ab7",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 11:47:07 GMT",
-      "section": "world"
-    },
-    {
-      "id": "4af59a20ddcbb37e",
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 20:38:39 GMT",
+      "id": "6ec283347ebeb2b3",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 02:33:52 GMT",
       "section": "world"
     },
     {
@@ -81,19 +65,19 @@
       "section": "world"
     },
     {
-      "id": "15372f75db46864e",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 04:10:27 GMT",
+      "id": "e1569df8138c7365",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 06:01:22 GMT",
       "section": "world"
     },
     {
-      "id": "f5c3bd0675389c9e",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 01:08:55 GMT",
+      "id": "4af59a20ddcbb37e",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT",
       "section": "world"
     },
     {
@@ -102,6 +86,30 @@
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 21:48:47 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6dd555cc3a30172d",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "section": "world"
+    },
+    {
+      "id": "6f7ab794be5b8f72",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "section": "world"
+    },
+    {
+      "id": "f5c3bd0675389c9e",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 01:08:55 GMT",
       "section": "world"
     },
     {
@@ -201,19 +209,19 @@
       "section": "world"
     },
     {
-      "id": "2ab9f93400bc54ef",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:16:09 GMT",
-      "section": "world"
-    },
-    {
       "id": "19b5a6ab3344eea7",
       "title": "Storm Eric brings snow and ice for parts of the UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 02 Jan 2027 03:28:08 GMT",
+      "published": "Sat, 02 Jan 2027 11:21:44 GMT",
+      "section": "science"
+    },
+    {
+      "id": "89c51589fb7cfa7e",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 06:50:25 GMT",
       "section": "science"
     },
     {
@@ -289,11 +297,11 @@
       "section": "science"
     },
     {
-      "id": "c78c912be601f971",
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:52:41 GMT",
+      "id": "dade052841e17870",
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 07:25:34 GMT",
       "section": "science"
     },
     {
@@ -318,22 +326,6 @@
       "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
       "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 06:13:34 GMT",
-      "section": "science"
-    },
-    {
-      "id": "489c0d4e00810c22",
-      "title": "How heatwaves are causing mass fish deaths",
-      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:10:39 GMT",
-      "section": "science"
-    },
-    {
-      "id": "dafe3c7263f0a862",
-      "title": "Butterfly numbers booming in an 'unlikely spot'",
-      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 14:14:11 GMT",
       "section": "science"
     },
     {
